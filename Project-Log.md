@@ -14,9 +14,9 @@ Progress
 --------
 Current goal: Translate the title menu.
 
-Installed Windows 11 and WSL. Hardest part was working how to turn on secure boot without CSM. Development will continue in Ubuntu because it's easy for me.
-Extracted the files with isodump. There are 2 engines each with their directories: 2D and 3D. These have .EXE and .MPS files. Nothing turns up on Google on .MPS. The only .TIM file is the "SCEI Presents" opening card.
-Grepping for ベルデセルバ didn't give any results, but I half-expected that, because contemporary operating systems use UTF-8 for encoding text, but in this error, they would've used Shift-JIS.
-Using iconv to convert that to Shift-JIS did yield results. The text is within the executables.
-I need to check whether it supports half-width Latin characters. For a first iteration, this isn't necessary though.
-A first attempt at switching the text didn't yield any results.
+* Installed Windows 11 and WSL. Hardest part was working how to turn on secure boot without CSM. Development will continue in Ubuntu because it's easy for me.
+* Extracted the files with isodump. There are 2 engines each with their directories: 2D and 3D. These have .EXE and .MPS files. Nothing turns up on Google on .MPS. The only .TIM file is the "SCEI Presents" opening card.
+* Grepping for ベルデセルバ didn't give any results, but I half-expected that, because contemporary operating systems use UTF-8 for encoding text, but in this error, they would've used Shift-JIS.
+* Using iconv to convert that to Shift-JIS did yield results. The text is within the executables.
+* I need to check whether it supports half-width Latin characters. For a first iteration, this isn't necessary though.
+* A first attempt at switching some text and rebuilding the image didn't yield any results.
